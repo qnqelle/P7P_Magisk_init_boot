@@ -2,6 +2,10 @@
 
 ### fastboot flash init_boot {path_to_init_boot.img}
 
+## Android 17:
+
+- [Jun 2026, CP2A.260605.012, patched with Magisk 30.7](https://github.com/anaelle-dev/P7P_Magisk_init_boot/raw/main/26_06_CP2A.260605.012_30700.img)
+
 ## Android 16:
 
 - [Apr 2026, CP1A.260405.005, patched with Magisk 30.7](https://github.com/anaelle-dev/P7P_Magisk_init_boot/raw/main/26_04_CP1A.260405.005_30700.img)
