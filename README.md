@@ -4,6 +4,7 @@
 
 ## Android 17:
 
+- [December 2026, CP4A.261205.008.B2, patched with Magisk 31.1](https://github.com/anaelle-dev/P7P_Magisk_init_boot/raw/main/26_12_CP4A.261205.008.B2_31100.img)
 - [November 2026, CP4A.261105.040.A1, patched with Magisk 31.1](https://github.com/anaelle-dev/P7P_Magisk_init_boot/raw/main/26_11_CP4A.261105.040.A1_31100.img)
 - [October 2026, CP3A.261005.002.A1, patched with Magisk 31.1](https://github.com/anaelle-dev/P7P_Magisk_init_boot/raw/main/26_10_CP3A.261005.002.A1_31100.img)
 - [September 2026, CP3A.260905.009, patched with Magisk 31.1](https://github.com/anaelle-dev/P7P_Magisk_init_boot/raw/main/26_09_CP3A.260905.009_31100.img)
